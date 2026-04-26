@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inventory-rl"
+version = "0.1.0"
+description = "Multi-Echelon Inventory Policy Learning — Newsvendor + (s, S) + PPO"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+  "scikit-learn>=1.4",
+  "matplotlib",
+  "seaborn",
+  "gymnasium>=0.29",
+  "stable-baselines3>=2.3",
+  "joblib",
+  "pyarrow",
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic>=2",
+  "mlflow",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "httpx",
+  "ruff",
+  "jupyterlab",
+  "nbformat",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
